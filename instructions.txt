@@ -1,0 +1,7 @@
+1. make clean
+make qemu CPUS=2
+
+
+2. ls &
+
+3. cpu_stats
